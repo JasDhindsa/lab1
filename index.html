@@ -1,0 +1,107 @@
+<! This little bit of code started with https://www.wikihow.com/Create-a-Questionnaire-in-HTML and got modified, by then using info from w3schools.com to continue.
+
+This is an UGLY survey....  PLEASE MODIFY IT!
+
+Caroline Barrière
+May 2020
+
+>
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <! IMPORTANT to use a CSS file - external >
+    <link href="styles/styles.css" rel="stylesheet" type="text/css" />
+    <title>Provigo UI Survey</title>
+  </head>
+
+  <body>
+    <h1>Provigo UI Survey</h1>
+
+    <div class="site-card">
+      <div>
+        <a href="http://Provigo.ca" target="_blank" rel="noopener">
+          <img src="images/Provigo-FrontPage.JPG" alt="Provigo front page" />
+        </a>
+      </div>
+      <div>
+        <p>
+          Visit the site:
+          <a href="http://Provigo.ca" target="_blank" rel="noopener">Provigo</a>
+        </p>
+        <p>
+          What do you think of the Provigo website's user interface? Please
+          answer the short survey.
+        </p>
+      </div>
+    </div>
+
+    <form id="surveyForm" action="#" method="post">
+      <div class="question">
+        <h2>Personal Information</h2>
+        <label for="firstname">First name</label>
+        <input id="firstname" name="firstname" type="text" />
+        <label for="lastname">Last name</label>
+        <input id="lastname" name="lastname" type="text" />
+      </div>
+
+      <div class="question">
+        <label for="feature"
+          >Short answer: Which feature do you use most?</label
+        >
+        <input id="feature" name="feature" type="text" />
+      </div>
+
+      <div class="question">
+        <h2>Overall rating (choose one)</h2>
+        <div class="inline">
+          <label
+            ><input type="radio" name="ui_rating" value="poor" /> Poor</label
+          >
+          <label
+            ><input type="radio" name="ui_rating" value="fair" /> Fair</label
+          >
+          <label
+            ><input type="radio" name="ui_rating" value="good" /> Good</label
+          >
+          <label
+            ><input type="radio" name="ui_rating" value="excellent" />
+            Excellent</label
+          >
+        </div>
+      </div>
+
+      <div class="question">
+        <h2>What you like (multiple choice)</h2>
+        <label><input type="checkbox" name="color" value="red" /> Red</label>
+        <label
+          ><input type="checkbox" name="color" value="green" /> Green</label
+        >
+        <label><input type="checkbox" name="color" value="blue" /> Blue</label>
+      </div>
+
+      <div class="question">
+        <label for="favorite">What is your favorite fruit?</label>
+        <select id="favorite" name="favorite">
+          <option value="Apples" selected>Apples</option>
+          <option value="Oranges">Oranges</option>
+          <option value="Bananas">Bananas</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="5" cols="40"></textarea>
+      </div>
+
+      <div class="actions">
+        <button id="submitButton" type="submit">
+          Submit your questionnaire
+        </button>
+      </div>
+
+      <p id="signature">Site created by Caroline Barrière</p>
+    </form>
+  </body>
+</html>
